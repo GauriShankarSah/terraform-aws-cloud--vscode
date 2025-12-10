@@ -1,0 +1,10 @@
+terrafrom init
+terraform plan
+terraform validate  
+terraform apply
+terraffrom destroy
+
+terraform init -upgrade
+
+rm -Recurse -Force .terraform
+terraform init -upgrade

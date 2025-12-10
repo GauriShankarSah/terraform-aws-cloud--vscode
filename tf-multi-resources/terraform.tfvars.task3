@@ -1,0 +1,7 @@
+ec2_config = [{
+    ami = "value" #ubuntu
+    instance_type = "t3.micro"
+}, {
+    ami = "amazon" #amazon-linux
+    instance_type = "t3.micro"
+}]
